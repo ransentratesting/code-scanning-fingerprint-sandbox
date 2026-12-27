@@ -1,0 +1,3 @@
+settings
+owner = nobody@example.com
+color = green
